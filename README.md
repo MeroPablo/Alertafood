@@ -6,7 +6,7 @@ Aplicación móvil para **Android**, orientada a gestionar el inventario domést
 
 **Último incremento: [R-01, qué cocinar](docs/R-01-recetas-locales.md).** Ocho recetas locales a partir de ingredientes escritos o seleccionados del inventario, sin foto ni IA externa y sin modificar existencias. Formato comprobado, análisis limpio, **212 pruebas Flutter aprobadas y build offline/inspección de APK verificados**. Esta versión de recetas todavía no se instaló en un teléfono. Recordatorios reales/T-02 siguen pendientes.
 
-Publicación pública en `MeroPablo/Alertafood` autorizada mediante `APROBADO`: [revisión y flujo de importación](docs/publicacion-github.md). Se realiza en rama con PR para revisión; no implica fusión automática ni publicación en Play Store.
+Código publicado en [feature/importacion-inicial](https://github.com/MeroPablo/Alertafood/tree/feature/importacion-inicial), con [PR #1](https://github.com/MeroPablo/Alertafood/pull/1) abierto contra main. [Resultado y límites](docs/publicacion-github.md): no fusionado; GitHub exige habilitar a `luis149` como colaborador antes de asignarle revisión. No es una publicación en Play Store.
 
 **Fase 2: POC inicial F2-09 aprobada en Android.** Análisis limpio, **141 pruebas host y un recorrido aislado de notificaciones/SQLite aprobados**. APK normal restaurado y abierto; el usuario confirmó que ve correctamente su inventario. T-02 completa sigue pendiente: no acredita proceso cerrado, periódico, reinicio/Doze ni recordatorios funcionales sobre inventario real. Pruebas adicionales y publicación requieren autorización independiente.
 
