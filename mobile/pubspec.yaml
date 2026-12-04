@@ -1,0 +1,32 @@
+name: alertafood
+description: "AlertaFood para Android: estructura mínima y pantalla inicial en español."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.1.0
+  sqflite: ^2.4.6
+  path: ^1.9.1
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.1.5
+  flutter_local_notifications: 23.0.4
+  workmanager: 0.10.10
+  flutter_timezone: 5.1.1
+  timezone: 0.11.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
