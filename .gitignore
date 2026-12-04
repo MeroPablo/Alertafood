@@ -1,0 +1,52 @@
+# Configuración privada; conservar plantillas sin credenciales.
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Claves de firma Android y configuración específica del equipo.
+*.jks
+*.keystore
+key.properties
+local.properties
+
+# Bases de datos locales y archivos auxiliares; no incluir inventarios personales.
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Cachés, herramientas y artefactos generados por Flutter/Dart y Android.
+.dart_tool/
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+.gradle/
+.kotlin/
+build/
+coverage/
+*.apk
+*.aab
+
+# Configuración local de IDE; no excluir archivos compartidos de VS Code.
+.idea/
+*.iml
+
+# Archivos temporales del sistema y de Word.
+.DS_Store
+Thumbs.db
+Desktop.ini
+# Word también crea bloqueos temporales al abrir otros formatos, como Markdown.
+~$*
+
+# No excluir pubspec.lock: deberá versionarse cuando exista la aplicación.
+# Los perfiles .opencode/agents/ y los documentos originales se versionarán.
